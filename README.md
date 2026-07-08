@@ -51,7 +51,6 @@ The dataset contains Twitter engagement metrics including:
 
 ```
 PowerBI/
-Dataset/
 Screenshots/
 README.md
 ```
